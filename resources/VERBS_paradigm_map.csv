@@ -18,6 +18,7 @@ VII,VII_V,vii,^.*[^iou][iou]$,NONE
 VII,VII_d,vii,NONE,^.*d$
 VII,VII_n,vii,NONE,^.*n$
 VTA,VTA_C,vta,^.*[bcdfghjklmnpstz']$,NONE
+VTA,VTA_C,vta,^.*aaw$,NONE
 VTA,VTA_C,vta,^.*[^bcdfghjklmnpstzwa']w$,NONE
 VTA,VTA_Cw,vta,^.*[bcdfghjklmnpstwz']w$,NONE
 VTA,VTA_aw,vta,^.*aw$,NONE
