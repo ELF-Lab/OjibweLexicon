@@ -123,11 +123,11 @@ The draft had 1,166 rows. Chris Hammerly reviewed the 975 here (25 Nov 2026), al
 
 ## What is here
 
-975 rows:
+974 rows (975 reviewed; `niimi'idiiwag` VAIPL removed on 7 Dec 2026, CH: it duplicated `niimi'idii` VAI in `HammerlyFieldwork/`):
 
 | File | Rows |
 |---|---|
-| VERBS.csv | 779 |
+| VERBS.csv | 778 |
 | NOUNS.csv | 97 |
 | PROPER_NOUNS.csv | 81 |
 | ADVERBS.csv | 4 |
